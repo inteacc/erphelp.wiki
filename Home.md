@@ -4,7 +4,7 @@
 
 01. [General ledger](https://github.com/inteacc/erphelp/wiki/01-General-ledger)
 02. Bank and cash accounts
-03. Cost accounting
+03. [Cost accounting](https://github.com/inteacc/erphelp/wiki/Cost-accounting)
 04. Accounts Receivable
 05. Accounts Payable
 06. Assets Management
