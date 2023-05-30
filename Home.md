@@ -2,7 +2,7 @@
 
 ### BACK OFFICE
 
-01. General ledger and financial reports
+01. [General ledger](https://github.com/inteacc/erphelp/wiki/01-General-ledger)
 02. Bank and cash accounts
 03. Cost accounting
 04. Accounts Receivable
