@@ -14,3 +14,10 @@ Demand planning typically involves several key steps:
 * Performance monitoring: Continuously tracking and evaluating the accuracy of demand forecasts and comparing them with actual sales data to identify areas for improvement and adjust planning processes accordingly.
 
 Demand planning relies on a combination of historical data, market intelligence, customer behavior analysis, and collaborative decision-making to generate reliable and actionable forecasts. It plays a vital role in optimizing inventory levels, reducing costs, minimizing stockouts, and ensuring smooth operations throughout the supply chain.
+
+Here is the high level steps in Demand management in Inteacc ERP systems:
+
+<img width="1015" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/77fa3e84-1b86-4ccb-924a-b4d0203bfad6">
+
+
+This is a simplified model of planning, in real-life the Inteacc planning engine handles smoothly more complex steps that involve a lot more steps and dependencies, e.g. whether the components used are also procured and to produce what the input materials required and when to start producing the components to ensure the components are timely available at an optimum level.
