@@ -24,33 +24,34 @@
 
 ### SUPPLY CHAIN
 
-15. Demand forecasting
-16. Planning
-17. Inventory management
-18. Warehouse Management system
-19. Distribution and TMS
-20. Commercial
-21. Procurement
+15. Sales forecasting
+16. Demand planning
+17. Production planning
+18. Inventory management
+19. Warehouse Management system
+20. Distribution and TMS
+21. Commercial
+22. Procurement
 
 ### HUMAN RESOURCES INFORMATION SYSTEM
 
-22. Organization and talents management
-23. Hiring management
-24. Performance management
-25. Leave and attendance
-26. Payroll
-27. Learning & development
+23. Organization and talents management
+24. Hiring management
+25. Performance management
+26. Leave and attendance
+27. Payroll
+28. Learning & development
 
 ### INDUSTRY SPECIFIC add-ons: Readymade garments
 
-28. Garments Merchandizing and order to cash management
-29. Production planning and production management
-30. Production capacity and load balancing
+29. Garments Merchandizing and order to cash management
+30. Production planning and production management
+31. Production capacity and load balancing
 
 ### INDUSTRY SPECIFIC add-ons: Real estate developer
 
-31. Property development
-32. Project and materials planning
-33. Design coordination
-34. Construction management
-35. Property sales, allotment
+32. Property development
+33. Project and materials planning
+34. Design coordination
+35. Construction management
+36. Property sales, allotment
