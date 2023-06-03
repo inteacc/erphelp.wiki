@@ -8,6 +8,8 @@
 
 ## 2. Employee profile
 
+When an employee is created, the Job position is automatically populated by the respective employee profile.
+
 
 ## 3. Employee transfer:
 When a Job position is selected in the employee profile, the related Job family or department is updated automatically in the employee profile screen while the section field is editable from a pull-down option for the user to select the right section.
