@@ -30,11 +30,21 @@ When an employee is transferred from one position to another, the following acti
 ## 05. Employee Separation
 There are many different events by which an employee can be separated. In InteAcc HRIS, you will find the following different types of separation when you go to the respective screen:
 
-<img width="354" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/5411dfc4-fe00-455b-8ec6-5786c281525f">
+There are a number of configurations done at different master data levels that can drive the separation process and calculation of final settlement of the outgoing employees.
 
-As some are triggered by employees or employers and some are pre0defined or some type of separation is neither under the control of the employee nor employer, the financial settlement can vary depending on the separation type.
+As some separations are triggered by employees or employers and some are predefined or some type of separation is neither under the control of the employee nor employer, the financial settlement can vary depending on the separation type.
 
 
+Notice period and the off-boarding process is defined at the Employee category level.
+
+<img width="876" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/86b57bc5-0e2c-4c15-a884-f565cdc81dab">
+
+
+The employee separation entry in Inteacc HRIS can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
+
+
+### Salary on hold for outgoing employee
+When a separation process is initiated, the salary of the employee goes on hold automatically for the rest of the period. When the salary is processed, the outgoing employee's salary is calculated but it is not released for payment (automatic). However, in exceptional cases, the on-hold salary can be released if that month's salary is not processed thus it will be included in the salary sheet. However, in case it is not released before the salary is processed, a new payment process can be generated to pay the on-hold salary when required. If the on-hold salary is not paid, this goes to the final settlement automatically.
 
 
 
