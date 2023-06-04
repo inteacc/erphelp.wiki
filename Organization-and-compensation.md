@@ -4,7 +4,7 @@
 
 
 ### 1.1 Correction in Job Position
-
+If there are any changes made in the Job position, the corresponding update in the Employee profile is done automatically. i.e. Job family, department, section, manager position, manager, etc.
 
 ## 2. Employee profile
 
