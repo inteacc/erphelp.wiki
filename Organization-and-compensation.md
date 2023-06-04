@@ -27,4 +27,14 @@ When an employee is transferred from one position to another, the following acti
 * All the direct report job positions' manager position is updated 
 * All the employees of those direct report job positions are updated with the manager-employee accordingly 
 
+## 05. Employee Separation
+There are many different events by which an employee can be separated. In InteAcc HRIS, you will find the following different types of separation when you go to the respective screen:
+
+<img width="354" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/5411dfc4-fe00-455b-8ec6-5786c281525f">
+
+As some are triggered by employees or employers and some are pre0defined or some type of separation is neither under the control of the employee nor employer, the financial settlement can vary depending on the separation type.
+
+
+
+
 
