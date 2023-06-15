@@ -13,45 +13,46 @@
 ### SALES
 
 09. Sales management
-10. Secondary sales system
+10. Sales promotions, discounts management
+11. Secondary sales system
 
 ### INDUSTRIAL OPERATIONS
 
-11. Production management
-12. Production capacity management
-13. Quality management
-14. Maintenance and Engineering  
+12. Production management
+13. Production capacity management
+14. Quality management
+15. Maintenance and Engineering  
 
 ### SUPPLY CHAIN
 
-15. Sales forecasting
-16. Demand planning
-17. Production planning
-18. Inventory management
-19. Warehouse Management system
-20. Distribution and TMS
-21. Commercial
-22. Procurement
+16. Sales forecasting
+17. Demand planning
+18. Production planning
+19. Inventory management
+20. Warehouse Management system
+21. Distribution and TMS
+22. Commercial
+23. Procurement
 
 ### HUMAN RESOURCES INFORMATION SYSTEM
 
-23. Organization and talents management
-24. Hiring management
-25. Performance management
-26. Leave and attendance
-27. Payroll
-28. Learning & development
+24. Organization and talents management
+25. Hiring management
+26. Performance management
+27. Leave and attendance
+28. Payroll
+29. Learning & development
 
 ### INDUSTRY SPECIFIC add-ons: Readymade garments
 
-29. Garments Merchandizing and order to cash management
-30. Production planning and production management
-31. Production capacity and load balancing
+30. Garments Merchandizing and order to cash management
+31. Production planning and production management
+32. Production capacity and load balancing
 
 ### INDUSTRY SPECIFIC add-ons: Real estate developer
 
-32. Property development
-33. Project and materials planning
-34. Design coordination
-35. Construction management
-36. Property sales, allotment
+33. Property development
+34. Project and materials planning
+35. Design coordination
+36. Construction management
+37. Property sales, allotment
