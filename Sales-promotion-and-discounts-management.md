@@ -2,7 +2,7 @@
 
 Promotion scheme
 
-<a class="CID09d8c3a4-df95-4bb8-9161-47d8d2ddaec8" data-sessionid="25e02986-54e2-49c7-b199-b946401ae479" data-shapeids="4" data-slideid=""> </a><div>
+<a class="CID10f50fcf-c245-4006-9af1-591f49c686c5" data-sessionid="50987937-02cd-401b-aed6-f927d2111207" data-shapeids="4" data-slideid=""> </a><div>
 
 Criteria category​ | Cust Benefit type​ | Inclusion​ | Exclusion​
 -- | -- | -- | --
@@ -12,10 +12,16 @@ No Criteria​ | a) Discount percent​​​​​ | a) Discount percent can be
 Product minimum quantity​ | a) Discount percent​​ | Same to above 'discount percent rule', when the minimum quantity of the product is met​ | ​
 ​ | b) Discount price​ | Same to above 'discount price rule', when the minimum quantity of the product is met​ | ​
 ​ | c) Periodic bonus amount​ | Same to above 'bonus amount rule' , when the minimum quantity of the product is met​ | ​
+​ | d) Flat rate​ | Flat rate include VAT.​ | ​
 Minimum order size amount​ | a) Discount percent​​​c) Periodic bonus amount​ | a) The discount will be calculated on the whole order and be given in the sales order concerned.​​c) The discount will be calculated on the whole order but paid periodically​ | Any product or product group, customer or customer group can be included from the promotion through specific table​
 Discount and order size slab rate​ | a) Discount percent​​c) Periodic bonus amount​ | a) The discount amount is calculated based on the sales order amount and % of discount defined.​ | Any specific product can be excluded from the slab rate through the specific table​
 
 </div>
+
+## Flat rate
+When the flat rate is selected, the price without VAT is adjust to keep the price including VAT.
+
+
 
 
 
