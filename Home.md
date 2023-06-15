@@ -13,7 +13,7 @@
 ### SALES
 
 09. Sales management
-10. Sales promotions, discounts management
+10. [Sales promotion and discounts management](https://github.com/inteacc/erphelp/wiki/Sales-promotion-and-discounts-management)
 11. Secondary sales system
 
 ### INDUSTRIAL OPERATIONS
