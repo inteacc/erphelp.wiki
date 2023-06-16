@@ -19,10 +19,20 @@ Discount and order size slab rate​ | a) Discount percent​​c) Periodic bonu
 </div>
 
 ## Flat rate
-When the flat rate is selected, the price without VAT is adjust to keep the price including VAT.
+When the flat rate is selected, the price without VAT is adjusted to keep the price including VAT.
 
 
 
+## Monthly Sales Disc
+This parameter has two options:
+* DISCOUNT_IN_NEXT_INVOICE
+* ISSUE_CREDIT_NOTE
+
+This set of parameters is effective only when you have Criteria Category = "CriteriaCategory.MONTHLY_TOTAL_SALES_DISCOUNT" selected. If this option is selected, respective customers' monthly total sales is checked with the minimum amount defined in this promo scheme. If the sales are >= this minimum amount, this module will automatically calculate the monthly sales discount for the customer.
+
+In terms of adjustment of this discount, here is how it works: When DISCOUNT_IN_NEXT_INVOICE is selected, next month's first invoice will be discounted by the monthly sales discount amount calculated.
+
+When the option ISSUE_CREDIT_NOTE is selected, the system will automatically issue credit note (a background nightly job will do.)
 
 
 
