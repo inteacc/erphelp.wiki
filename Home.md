@@ -40,7 +40,7 @@
 25. Hiring management
 26. Performance management
 27. Leave and attendance
-28. Payroll
+28. [Payroll management](https://github.com/inteacc/erphelp/wiki/Payroll-management)
 29. Learning & development
 
 ### INDUSTRY SPECIFIC add-ons: Readymade garments
