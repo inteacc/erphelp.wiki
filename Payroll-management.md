@@ -28,3 +28,4 @@ A salary can be only for a bonus or it can also be a salary + bonus. Before a bo
 Other info:
 <img width="1418" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/e7a90eaf-2974-4ccf-a91f-f9e3a5bea152">
 
+Some info is automatically populated based on the salary period e.g. calendar year, financial period, financial year, income year, leave year etc.
