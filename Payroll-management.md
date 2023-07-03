@@ -1,6 +1,6 @@
 # Payroll management
 
-## Salary - payscale employees
+## SALARY - PAYSCALE employees
 Through this process, the salary is generated for the employees with the payscale defined. 
 
 Selection screen
@@ -25,7 +25,17 @@ This indicates the processed salary includes only bonuses, not any salary of the
 ### Bonus order: Company
 A salary can be only for a bonus or it can also be a salary + bonus. Before a bonus is processed, a bonus order needs to be created.
 
-Other info:
+### Other info:
 <img width="1418" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/e7a90eaf-2974-4ccf-a91f-f9e3a5bea152">
 
 Some info is automatically populated based on the salary period e.g. calendar year, financial period, financial year, income year, leave year etc.
+
+## PROCESS SALARY
+After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
+
+<img width="1795" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/3516da39-8ced-448f-8fbc-80faee0cbef8">
+
+Select the "Salary payscale" by clicking on the checkbox on the left column, you will find all available option buttons are activated. 
+<img width="170" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/befdb8d8-9fe4-4c53-a58c-ce0940c68a29">
+
+Click on the "Calc payroll" button to process the salary. The system will calculate the salary of all the employees within the scope included.
