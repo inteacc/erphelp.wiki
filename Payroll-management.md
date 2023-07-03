@@ -5,7 +5,8 @@ Through this process, the salary is generated for the employees with the payscal
 
 Selection screen
 
-<img width="1539" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/ba273a82-bc16-4631-8635-c3de77bcacc7">
+<img width="1558" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/1f802f38-dfd4-4730-b85e-850abb738b9a">
+
 
 
 ### Pay period
