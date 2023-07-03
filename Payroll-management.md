@@ -12,6 +12,7 @@ When you create a salary, the initial screen above will appear unfiled except it
 
 ### Pay period type
 Salary can be processed for the full month or fractions of it.
+
 <img width="366" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/8349b0dd-2374-4d54-8919-76eb03aba6fb">
 
 Based on what you select, the "Date to" is automatically updated.
@@ -21,5 +22,9 @@ In case you process a faction of a month's salary, the next salary will take the
 ### Bonus only
 This indicates the processed salary includes only bonuses, not any salary of the employees. When this option is selected, selection of bonus order will be mandatory.
 
-### Bonus order: company
+### Bonus order: Company
 A salary can be only for a bonus or it can also be a salary + bonus. Before a bonus is processed, a bonus order needs to be created.
+
+Other info:
+<img width="1418" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/e7a90eaf-2974-4ccf-a91f-f9e3a5bea152">
+
