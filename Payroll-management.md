@@ -5,7 +5,7 @@ Through this process, the salary is generated for the employees with the payscal
 
 Selection screen
 
-<img width="1558" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/1f802f38-dfd4-4730-b85e-850abb738b9a">
+<img width="1630" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/27ad0545-6f8b-426a-a2ee-07c52d6b6d35">
 
 
 ### New Salary
