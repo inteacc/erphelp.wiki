@@ -40,3 +40,11 @@ Select the "Salary payscale" by clicking on the checkbox on the left column, you
 <img width="170" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/befdb8d8-9fe4-4c53-a58c-ce0940c68a29">
 
 Click on the "Calc payroll" button to process the salary. The system will calculate the salary of all the employees within the scope included.
+
+## VIEW SALARY
+Once the salary is processed (calc payroll as above), you can select the salary payscale and click on "Edit" button to open the "salary payscale" where you will find a 2nd tab on top named "Salary details" and one table in the bottom of the screen showing the Journal.
+
+When you go to the "Salary detail" tab, initially you will find the screen contains no data. Click on the "Refresh" button, then the left pane of the split will load the list of employees with payroll-related data.
+<img width="1360" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/0f22dda7-65f7-4ebc-81a2-07c5d70c9099">
+
+The salary detail on your right-hand side panes will still no nothing. Select the employee on the left pane by placing the cursor by "click" then the dalary break-down of the selected employee will be displayed on the top right-hand side pane followed by the amounts by payment method in the bottom right side.
