@@ -10,5 +10,16 @@ Selection screen
 ### New Salary
 When you create a salary, the initial screen above will appear unfiled except it will be filled in by the default company of the user. In order to proceed, select the company code and operating location. The system will automatically populate the start and end date of the payroll. This is possible since the Inteacc payroll system knows as the last date the salary was paid. Therefore, you will find the "Date from" and "Date to" fields are read-only.
 
-### Pay period
-Salary can be processed 
+### Pay period type
+Salary can be processed for the full month or fractions of it.
+<img width="366" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/8349b0dd-2374-4d54-8919-76eb03aba6fb">
+
+Based on what you select, the "Date to" is automatically updated.
+
+In case you process a faction of a month's salary, the next salary will take the "Date to"  plus 1 as "Date from" automatically, you don't have to worry about when as the last salary is processed.
+
+### Bonus only
+This indicates the processed salary includes only bonuses, not any salary of the employees. When this option is selected, selection of bonus order will be mandatory.
+
+### Bonus order: company
+A salary can be only for a bonus or it can also be a salary + bonus. Before a bonus is processed, a bonus order needs to be created.
