@@ -35,7 +35,8 @@ After the initial info e.g. Company, Operating location (and Bonus order, if app
 
 <img width="1795" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/3516da39-8ced-448f-8fbc-80faee0cbef8">
 
-Select the "Salary payscale" by clicking on the checkbox on the left column, you will find all available option buttons are activated. 
+Select the "Salary payscale" by clicking on the checkbox on the left column, you will find all available option buttons are activated.
+ 
 <img width="170" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/befdb8d8-9fe4-4c53-a58c-ce0940c68a29">
 
 Click on the "Calc payroll" button to process the salary. The system will calculate the salary of all the employees within the scope included.
