@@ -20,6 +20,12 @@ When an employee is created, the Job position is automatically populated by the 
 ## 03. Employee salary approval
 In order put the employee's salary on approval check the field "ready for approval" in the Salary tab of the Employee profile. Once the salary is approved, the active employee will be included in the payroll processing automatically.
 
+
+## 04. Job Confirmation
+
+<img width="1789" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/d07ec0ad-cc3c-4328-8efe-0251b1a36c83">
+
+
 ## 04. Employee transfer:
 When a Job position is selected in the employee profile, the related Job family or department is updated automatically in the employee profile screen while the section field is editable from a pull-down option for the user to select the right section.
 
