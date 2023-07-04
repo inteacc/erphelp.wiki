@@ -30,7 +30,8 @@ Click on the job confirmation menu and display the list screen like below. As yo
 To create a new job confirmation, you have the option to filter the employees from the left side table. Select the employee you want to create the job confirmation for and then click on the "Create job confirmation" button.
 
 
-<img width="1789" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/d07ec0ad-cc3c-4328-8efe-0251b1a36c83">
+<img width="1526" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/a9170a74-2bd7-4a06-9ca5-534eee5ecd28">
+
 
 A new pop-up screen will appear where you will find the respective employee information is already been populated automatically. You new need to enter the remaining information to initiate job confirmation.
 
