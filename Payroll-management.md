@@ -49,9 +49,16 @@ When you go to the "Salary detail" tab, initially you will find the screen conta
 
 The salary detail on your right-hand side panes will still no nothing. Select the employee on the left pane by placing the cursor by "click" then the dalary break-down of the selected employee will be displayed on the top right-hand side pane followed by the amounts by payment method in the bottom right side.
 
-## Filtering
+### Filtering
 In general, you may have hundreds or thousands of employees in one company + operating location, therefore, you will often need to filter employees. In this screen you will find filter options as follows:
 
 <img width="521" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/290f8b8b-b485-487b-9199-04c99ca001ff">
 
-Subject to user-authorization, you can create, edit and maintain different filtering options and use when you/any user needs. This is fully user-definable and flexible.
+Subject to user authorization, you can create, edit and maintain different filtering options and use when you/any user needs. This is fully user-definable and flexible.
+
+## SALARY PAYMENT
+After the salary is processed, the next step is Salary payment. Before you can create a "salary payment" entry, the salary payscale has to be ready for payment by clicking the button "".
+
+<img width="1006" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/a97b0204-f0c6-46f9-bc10-6248a19279f7">
+
+
