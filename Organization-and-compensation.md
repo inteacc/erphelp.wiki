@@ -24,7 +24,6 @@ In order put the employee's salary on approval check the field "ready for approv
 ## 04. Job Confirmation
 Click on the job confirmation menu and display the list screen like below. As you see there are two sections, on your left, the table shows the list of employees whose job confirmation is not done yet. On your right-hand side table, this shows confirmation in progress or completed, depending on what options you have selected from the radio-button options you have. 
 
-A new pop-up screen will appear where you will find the respective employee information is already been populated automatically. You new need to enter the remaining information to initiate job confirmation.
 
 <img width="1791" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/0276bf42-6ae9-4727-8e00-4715d3bee377">
 
@@ -32,6 +31,8 @@ To create a new job confirmation, you have the option to filter the employees fr
 
 
 <img width="1789" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/d07ec0ad-cc3c-4328-8efe-0251b1a36c83">
+
+A new pop-up screen will appear where you will find the respective employee information is already been populated automatically. You new need to enter the remaining information to initiate job confirmation.
 
 
 ## 04. Employee transfer:
