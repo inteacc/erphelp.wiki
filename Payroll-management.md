@@ -59,7 +59,7 @@ Subject to user authorization, you can create, edit and maintain different filte
 
 ### Salary on-hold
 The salary of an employee can be on hold in the event of the following:
-* When the employee separation process is initiated
+* When the [employee separation](https://github.com/inteacc/erphelp/wiki/Organization-and-compensation#05-employee-separation) is initiated
 * Manually putting the salary of any employee on hold
 
  
