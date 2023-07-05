@@ -59,8 +59,8 @@ Notice period and the off-boarding process is defined at the Employee category l
 The employee separation entry in Inteacc HRIS can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
 
 
-### Salary on hold for outgoing employee
-When a separation process is initiated, the salary of the employee goes on hold automatically for the rest of the period. When the salary is processed, the outgoing employee's salary is calculated but it is not released for payment (automatic). However, in exceptional cases, the on-hold salary can be released if that month's salary is not processed thus it will be included in the salary sheet. However, in case it is not released before the salary is processed, a new payment process can be generated to pay the on-hold salary when required. If the on-hold salary is not paid, this goes to the final settlement automatically.
+### Salary on hold for an outgoing employee
+When a separation process is initiated, the [salary of the employee goes on hold](https://github.com/inteacc/erphelp/wiki/Payroll-management#salary-on-hold) automatically for the rest of the period. When the salary is processed, the outgoing employee's salary is calculated but it is not released for payment (automatic). However, in exceptional cases, the on-hold salary can be released if that month's salary is not processed thus it will be included in the salary sheet. However, in case it is not released before the salary is processed, a new payment process can be generated to pay the on-hold salary when required. If the on-hold salary is not paid, this goes to the final settlement automatically.
 
 
 
