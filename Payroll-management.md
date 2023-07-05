@@ -47,7 +47,7 @@ Once the salary is processed (calc payroll as above), you can select the salary 
 When you go to the "Salary detail" tab, initially you will find the screen contains no data. Click on the "Refresh" button, then the left pane of the split will load the list of employees with payroll-related data.
 <img width="1360" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/0f22dda7-65f7-4ebc-81a2-07c5d70c9099">
 
-The salary detail on your right-hand side panes will still no nothing. Select the employee on the left pane by placing the cursor by "click" then the dalary break-down of the selected employee will be displayed on the top right-hand side pane followed by the amounts by payment method in the bottom right side.
+The salary detail on your right-hand side panes will still no nothing. Select the employee on the left pane by placing the cursor by clicking, then the salary breakdown of the selected employee will be displayed on the top right-hand side pane followed by the amounts by payment method in the bottom right side.
 
 ### Filtering
 In general, you may have hundreds or thousands of employees in one company + operating location, therefore, you will often need to filter employees. In this screen you will find filter options as follows:
@@ -55,6 +55,14 @@ In general, you may have hundreds or thousands of employees in one company + ope
 <img width="521" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/290f8b8b-b485-487b-9199-04c99ca001ff">
 
 Subject to user authorization, you can create, edit and maintain different filtering options and use when you/any user needs. This is fully user-definable and flexible.
+
+
+### Salary on-hold
+The salary of an employee can be on hold in the event of the following:
+* When the employee separation process is initiated
+* Manually putting the salary of any employee on hold
+
+ 
 
 ## SALARY PAYMENT
 After the salary is processed, the next step is Salary payment. Before you can create a "salary payment" entry, the salary payscale has to be ready for payment by clicking the button "".
