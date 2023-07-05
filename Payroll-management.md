@@ -62,7 +62,8 @@ The salary of an employee can be on hold in the event of the following:
 * When the [employee separation](https://github.com/inteacc/erphelp/wiki/Organization-and-compensation#05-employee-separation) is initiated
 * Manually putting the salary of any employee on hold
 
- 
+When any employee's salary is on-hold, actually the salary is still calculated in "Salary payscale". The salary is only processed up to the effective date if the effective date is falling within the month's salary processed. However, when creating the Salary payment, the respective employee's salary is not included in the payment being on hold.
+
 
 ## SALARY PAYMENT
 After the salary is processed, the next step is Salary payment. Before you can create a "salary payment" entry, the salary payscale has to be ready for payment by clicking the button "".
