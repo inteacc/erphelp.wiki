@@ -113,3 +113,6 @@ Payroll group: Select the respective payroll group of the employees. The payroll
 A company/organization may have one or many different calculation methods depending on the size and complexities of the organization.
 
 Calc method: Select the calculation method to be used in calculating the allowance for the employees under the payroll group. The calc method is also user definable.
+
+### Exceptional employees
+You can define any exception for any specific employees from the above configuration by payroll group. Go to the employee tab and define accordingly. The exception can be to include or exclude or even for a calculation method.
