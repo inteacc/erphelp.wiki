@@ -81,3 +81,6 @@ A Salary payment can be consisting one or more Salary payScales.
 
 <img width="1401" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/d6eb7b0b-a768-413a-977c-eede50dc8805">
 
+Select the company, respective Bank account or Mobile bank account (from where the amounts to be paid), Contact person etc.
+
+Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. 
