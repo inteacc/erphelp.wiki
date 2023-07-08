@@ -88,3 +88,28 @@ Select the company, respective Bank account or Mobile bank account (from where t
 
 Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
 
+## ALLOWANCE RATES
+Generally, the main salary is defined in the pay scale of the employees or a lump-sum amount in a smaller number of cases while the pay scale can be fixed or dynamic. Apart from such payscale-defined salary, if your organization has some other allowances or deductions which is calculated on specific variables then you can use the process defined in this section.
+
+For example, overtime pay is dependent on number of hours the employee worked over the standard working hours. This type of salary component can be defined by you as a user with appropriate access rights. Some examples are:
+
+* Overtime
+* Night allowance
+* Attendance bonus
+* Food allowance
+* Absent deduction
+* Late penalty
+
+<img width="1292" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/c5f93082-1829-43b3-92e0-9b7bef2d9e91">
+
+### Header entry
+Allowance: The selected allowance is used by the payroll system reflecting the salary component in the salary sheet. 
+
+Calc on: Select the pre-defined calculation method of the allowance. For example, overtime is calculated on "Hours of overtime work", night allowance is calculated on the number of nights the employee worked, etc.
+
+### Detail definition of the rules
+Payroll group: Select the respective payroll group of the employees. The payroll group a master data and is linked to the employee profile. The structure of payroll groups is based on your need to classify employees into different groups defining such allowance entitlements.
+
+A company/organization may have one or many different calculation methods depending on the size and complexities of the organization.
+
+Calc method: Select the calculation method to be used in calculating the allowance for the employees under the payroll group. The calc method is also user definable.
