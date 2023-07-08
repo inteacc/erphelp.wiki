@@ -77,4 +77,7 @@ After the salary is processed, the next step is Salary payment. Before you can c
 
 <img width="1006" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/a97b0204-f0c6-46f9-bc10-6248a19279f7">
 
+A Salary payment can be consisting one or more Salary payScales.
+
+<img width="1401" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/d6eb7b0b-a768-413a-977c-eede50dc8805">
 
