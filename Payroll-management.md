@@ -120,3 +120,5 @@ Calc method: Select the calculation method to be used in calculating the allowan
 You can define any exception for any specific employees from the above configuration by payroll group. Go to the employee tab and define accordingly. The exception can be to include or exclude or even for a calculation method.
 
 ## LOAN MANAGEMENT
+### Loan type
+Loan type is user-definable including different attributes of the loan.
