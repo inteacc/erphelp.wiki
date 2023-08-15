@@ -121,4 +121,9 @@ You can define any exception for any specific employees from the above configura
 
 ## LOAN MANAGEMENT
 ### Loan type
-Loan type is user-definable including different attributes of the loan.
+Loan type is user-definable including different attributes of the loan e.g. charging interest.
+
+Each loan may optionally have criteria for entitlements which is also user-definable.
+<img width="422" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/9efd4219-3190-46b8-b7d8-64b31409ce36">
+
+ 
