@@ -130,4 +130,5 @@ Each loan may optionally have criteria for entitlements which is also user-defin
 Company policy to define loan profiles that include attributes of loan like interest bearing or not, rate of interest, if there is any criteria to be fulfilled to get the loan etc.
 
 
- 
+## Loan application
+Any employee can apply online for a loan. The loan applications can also be submitted by HR or an authorized person on behalf of others. 
