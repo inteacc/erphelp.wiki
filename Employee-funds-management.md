@@ -16,8 +16,11 @@ The rule of contribution is defined in the respective fund's profile.
 ## General ledger
 
 ## Loan to employees/members
+Loan criteria
 
 ## Collection of installments
+
+## Early settlement of loans
 
 ## Investment
 
