@@ -20,6 +20,8 @@ Loan criteria
 
 ## Collection of installments
 
+## Reschedule loan
+
 ## Early settlement of loans
 
 ## Investment
