@@ -40,3 +40,36 @@ The use of one or multiple robust templates can save a lot of time for the repet
 ## Report engine
 
 
+## Integration of GL with other modules
+
+### Inventory integration
+Journals example
+    Purchase of Raw Materials on Credit:
+        Debit Raw Materials Inventory (Asset) Account
+        Credit Accounts Payable (Liability) Account
+
+    This entry records the purchase of raw materials on credit.
+
+    Recording Usage of Raw Materials in Production:
+        Debit Work-in-Progress (WIP) Inventory (Asset) Account
+        Credit Raw Materials Inventory (Asset) Account
+
+    This entry reflects the transfer of raw materials from the Raw Materials Inventory to the Work-in-Progress Inventory as they are used in the manufacturing process. The debit to WIP represents the increase in the value of the products in process, while the credit to Raw Materials Inventory reduces the value of raw materials on hand.
+
+    Recording the Cost of Goods Manufactured:
+        Debit Finished Goods Inventory (Asset) Account
+        Credit Work-in-Progress (WIP) Inventory (Asset) Account
+
+    This entry records the transfer of completed goods from the production process to Finished Goods Inventory. It reflects the completion of products and the removal of their cost from the Work-in-Progress Inventory.
+
+    Recording the Sale of Finished Goods:
+        Debit Accounts Receivable (Asset) or Cash (Asset) Account
+        Credit Sales Revenue (Income) Account
+        Debit Cost of Goods Sold (Expense) Account
+        Credit Finished Goods Inventory (Asset) Account
+
+    This entry reflects the sale of finished goods. The debit to Accounts Receivable (or Cash) and the credit to Sales Revenue recognize the sale, while the debit to Cost of Goods Sold (COGS) recognizes the cost of producing those goods. The credit to Finished Goods Inventory reduces the value of the inventory.
+
+These journal entries ensure that the cost of raw materials is gradually moved from Raw Materials Inventory to the COGS when they are consumed in the manufacturing process. This reflects the matching principle in accounting, where expenses are recognized in the same period as the revenue they help generate.
+
+
