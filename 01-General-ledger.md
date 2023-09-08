@@ -44,13 +44,13 @@ The use of one or multiple robust templates can save a lot of time for the repet
 
 ### Inventory integration
 Journals example
-    Purchase of Raw Materials on Credit:
+1)    Purchase of Raw Materials on Credit:
         Debit Raw Materials Inventory (Asset) Account
         Credit Accounts Payable (Liability) Account
 
     This entry records the purchase of raw materials on credit.
 
-    Recording Usage of Raw Materials in Production:
+2)    Recording Usage of Raw Materials in Production:
         Debit Work-in-Progress (WIP) Inventory (Asset) Account
         Credit Raw Materials Inventory (Asset) Account
 
