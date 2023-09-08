@@ -74,7 +74,8 @@ This entry records the transfer of completed goods from the production process t
 
         Credit Sales Revenue (Income) Account
 
-        Debit Cost of Goods Sold (Expense) Account
+        
+      Debit Cost of Goods Sold (Expense) Account
 
         Credit Finished Goods Inventory (Asset) Account
 
