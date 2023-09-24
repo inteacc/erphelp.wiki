@@ -63,5 +63,11 @@ The following screen-shot exhibits, when the row-level security is maintained fo
 
 <img width="1238" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/b1c96033-56f1-4d89-a82b-f3049213afe9">
 
+Use join when more than one Entity (Table) is joined to enforce the role. 
+
+The "Check syntax" button helps check if there is any error in writing the JPQL query condition.
+
+<img width="803" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/8d355b59-c02c-4bb7-bb2d-b8fa9570c7a0">
+
 
 
