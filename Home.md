@@ -15,24 +15,25 @@
 09. Sales management
 10. [Sales promotion and discounts management](https://github.com/inteacc/erphelp/wiki/Sales-promotion-and-discounts-management)
 11. Secondary sales system
+12. Retail sales
 
 ### INDUSTRIAL OPERATIONS
 
-12. Production management
-13. Production capacity management
-14. Quality management
-15. Maintenance and Engineering  
+13. Production management
+14. Production capacity management
+15. Quality management
+16. Maintenance and Engineering  
 
 ### SUPPLY CHAIN
 
-16. Sales forecasting
-17. Demand planning
-18. Production planning
-19. Inventory management
-20. Warehouse Management system
-21. Distribution and TMS
-22. Commercial
-23. Procurement
+17. Sales forecasting
+18. Demand planning
+19. Production planning
+20. Inventory management
+21. Warehouse Management system
+22. Distribution and TMS
+23. Commercial
+24. Procurement
 
 
 ### INDUSTRY SPECIFIC add-ons: Readymade garments
