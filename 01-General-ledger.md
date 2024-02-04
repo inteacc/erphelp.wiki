@@ -32,6 +32,18 @@ The use of one or multiple robust templates can save a lot of time for the repet
 ## Tax engine
 
 ## Bank reconciliation
+You can user your ERP system to reconcile bank transactions in your book with your Bank statement.
+
+Follow the steps below:
+1. Download electronic bank statements in Excel or CSV format unless you have been using API to directly download your company bank account into Inteacc ERP. 
+1. Create a reconciliation entry. Select the related bank account of the company and update the date range for which you're reconciling.
+1. Upload the electronic Bank statement from your bank
+1. Click Refresh to load the posted bank transactions recorded in your bank module. Now you will see both tables in the screen has records.
+1. Now we will reconcile. Compare amount and match. Check them when matching.
+1. Once atleast a pair of entries matched, click "Match".
+
+
+
 
 ## Cost centre
 
