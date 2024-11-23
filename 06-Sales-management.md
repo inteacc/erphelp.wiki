@@ -8,6 +8,7 @@ You can define a customer's "Ship to address" or "Bill to address" to handle mul
 
 # Ship terms and Incoterms
 This indicates where the goods will be shipped to with sellers's responsibility and associated cost.
+Each customer may have a default ship term and incoterms. The ship term/incoterms is selected in the sales order as it may vary from order to order sometimes.
 
 ## Ship term
 Shipping term is applicable to domestic sales and delivery. It can be ex-warehouse or it can be at customers warehouse or sales centre of the customer.
